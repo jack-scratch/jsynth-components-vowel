@@ -1,5 +1,7 @@
 import "./main.css";
 
+import Vowel from "./Vowel"
+
 window.ctx = new window.AudioContext() || window.webkitAudioContext();
 
 function App() {
@@ -8,7 +10,9 @@ function App() {
 			if (window.ctx.state === "suspended") {
 				window.ctx.resume();
 			}
-		}}></div>
+		}}>
+			<Vowel />
+		</div>
   );
 }
 
